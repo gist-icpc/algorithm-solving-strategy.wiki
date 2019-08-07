@@ -4,7 +4,7 @@
 
 - 문제: https://algospot.com/judge/problem/read/PICNIC
 
-![](file:///var/folders/gm/svx375k929l15sd5grykc6lw0000gn/T/com.apple.Safari/WebKitDropDestination-G2QiDANI/스크린샷%202019-08-07%20오전%2010.49.52.png)
+![image](file:///var/folders/gm/svx375k929l15sd5grykc6lw0000gn/T/com.apple.Safari/WebKitDropDestination-G2QiDANI/스크린샷%202019-08-07%20오전%2010.49.52.png)
 
 
 ## 풀이
