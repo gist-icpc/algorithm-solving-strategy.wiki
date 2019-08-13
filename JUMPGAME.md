@@ -1,11 +1,11 @@
-#책 페이지
+##책 페이지
 
 알고리즘 문제 해결 전략 1 p.215
 
-#문제 설명
+##문제 설명
 
 문제: https://algospot.com/judge/problem/read/JUMPGAME
-#풀이
+##풀이
 
 맨 윗쪽 윗 칸에서 시작하는 모든 경로를 하나씩 만들면서 끝까지 도달할 수 있는지 확인하는 완전 탐색 알고리즘이 필요하며 이를 재귀 호출 함수 jump(y, x)로 구현한다. 
 게임판의 (y, x) 위치에 있는 수를 jumpSize라고 하면 jump(y, x)함수는 jump(y+jumpSize, x) 혹은 jump(y, x+jumpSize) 함수를 리턴하며 재귀 호출이 진행된다.
